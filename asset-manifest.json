@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.js": "/agencia-azul/static/js/main.7f9aeccc.js",
-    "index.html": "/agencia-azul/index.html",
-    "main.7f9aeccc.js.map": "/agencia-azul/static/js/main.7f9aeccc.js.map"
+    "main.js": "/azul/static/js/main.7f9aeccc.js",
+    "index.html": "/azul/index.html",
+    "main.7f9aeccc.js.map": "/azul/static/js/main.7f9aeccc.js.map"
   },
   "entrypoints": [
     "static/js/main.7f9aeccc.js"
