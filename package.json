@@ -2,7 +2,7 @@
   "name": "agencia-azul",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://RebecaCRDev.github.io/agencia-azul",
+  "homepage": "https://RebecaCRDev.github.io/azul",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
