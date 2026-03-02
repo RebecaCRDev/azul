@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/azul/static/js/main.7f9aeccc.js",
+    "main.js": "/azul/static/js/main.f1ed9c0f.js",
     "index.html": "/azul/index.html",
-    "main.7f9aeccc.js.map": "/azul/static/js/main.7f9aeccc.js.map"
+    "main.f1ed9c0f.js.map": "/azul/static/js/main.f1ed9c0f.js.map"
   },
   "entrypoints": [
-    "static/js/main.7f9aeccc.js"
+    "static/js/main.f1ed9c0f.js"
   ]
 }
